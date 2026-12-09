@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived.** This is the Python implementation of BigBrotr, versions 1.0 to 6.6.9, kept with its full history, releases and documentation. BigBrotr is being rebuilt in Rust at [BigBrotr/bigbrotr](https://github.com/BigBrotr/bigbrotr). The package `bigbrotr` on PyPI stays installable.
+
 <p align="center">
   <a href="https://github.com/BigBrotr/bigbrotr/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/BigBrotr/bigbrotr/ci.yml?branch=develop&label=CI&logo=github" alt="CI"></a>
   <a href="https://github.com/BigBrotr/bigbrotr/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/BigBrotr/bigbrotr/codeql.yml?branch=develop&label=CodeQL&logo=github" alt="CodeQL"></a>
